@@ -75,6 +75,18 @@ SCHEMA = [
     {"key": "ref_scheme", "ex": "http", "type": str, "size": 64},
     {"key": "referrer", "ex": "http://mashable.com/", "type": str},
     {"key": "schema_version", "ex": "2.3.0", "type": str, "size": 64},
+    # Heartbeat field; may be absent.
+    {"key": "scroll_depth", "ex": 75, "type": int},
+    # Heartbeat field; may be absent.
+    {"key": "scroll_depth_basis", "ex": "auto", "type": str, "size": 16},
+    # Heartbeat field; may be absent.
+    {"key": "scroll_gate_cleared", "ex": True, "type": bool},
+    # Heartbeat field; may be absent.
+    {"key": "scroll_gated", "ex": True, "type": bool},
+    # Heartbeat field; may be absent.
+    {"key": "scroll_grew", "ex": True, "type": bool},
+    # Heartbeat field; may be absent.
+    {"key": "scroll_screens", "ex": 3, "type": int},
     {"key": "session", "ex": True, "type": bool},
     {"key": "session_id", "ex": 6, "type": int, "available_with_field": "session"},
     {"key": "session_initial_referrer", "ex": "http://mashable.com/", "type": str, "available_with_field": "session"},
